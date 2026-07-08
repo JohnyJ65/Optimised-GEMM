@@ -1,5 +1,0 @@
-
-gemm_profile.nsys-rep
-gemm_profile.sqlite
-CUDA.cu
-gitignore
